@@ -4,4 +4,4 @@
 ### Machine Learning
 ### DBMS
 ### Web Indexing
-### WEb Publishing
+### Web Publishing
